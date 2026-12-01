@@ -2,6 +2,12 @@
 
 이 레포는 H-RAS 화면 분석 자료를 담는다. `h-ras-frames/` 의 영상 프레임 844장(JPG)은 작업 산출물이라 git 에서 빼고 MinIO 로 옮겼다. `h-ras-screens/` 의 화면 캡처 38장은 이번 정리 범위 밖이라 그대로 둔다.
 
+## 어디서 받나
+
+- **MinIO(아래 주소)** 는 tailnet 안에서 자격(`opcho run --env-file=.env.op`, [적재 절차](https://github.com/TeamSPWK/swk-wiki/blob/main/swk-wiki-vault/40_Playbooks/_System/wiki-upload/references/minio-assets.md))이 있어야 받는다. 익명 요청은 403 이다.
+- **누구나(공개)** 는 이 PR 직전 커밋 `eb0ca66` 에 고정한 GitHub 주소로 받는다. 과거 이력은 지우지 않으므로 계속 열린다:
+  `https://raw.githubusercontent.com/TeamSPWK/assets/eb0ca6683719c222a2009feb727cbd20140d8bcd/<원래 경로>` (예: `.../h-ras-frames/frame_0001.jpg`)
+
 - 원래 레포 기준 커밋: `TeamSPWK/assets` `eb0ca66`
 - MinIO prefix: `s3://swk-wiki/assets/2026-12/repo-artifacts/` (버킷 `swk-wiki`, tailnet 한정 엔드포인트) · 객체 844개 · 280,622,502 B
 - manifest: `s3://swk-wiki/assets/2026-12/repo-artifacts/_manifest.json` (기계) · `s3://swk-wiki/assets/2026-12/repo-artifacts/_manifest.csv` (사람) — 키·크기·sha256·etag
